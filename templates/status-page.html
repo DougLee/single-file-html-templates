@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Service status page</title>
+</head>
+<body>
+<style>*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#f6f7fb;color:#172033}button,a{font:inherit}.wrap{width:min(960px,calc(100% - 32px));margin:auto}</style><style>main{padding:64px 0}.status{padding:18px 22px;background:#e7f8ef;border:1px solid #a7dec0;border-radius:12px;color:#155c39}.components{margin-top:32px;background:white;border:1px solid #e1e4eb;border-radius:14px;overflow:hidden}.row{display:flex;justify-content:space-between;padding:18px 22px;border-bottom:1px solid #eceef3}.row:last-child{border:0}.ok{color:#18794e}.incident{margin-top:38px}.incident p{line-height:1.7;color:#5b6475}.time{font-size:13px;color:#747d8f}</style><main class="wrap"><h1>System status</h1><p class="muted">Availability and incident history for ShowYourCode services.</p><div class="status"><strong>All systems operational</strong><br><small>Last checked one minute ago</small></div><section class="components" aria-label="Components"><div class="row"><span>Web application</span><strong class="ok">Operational</strong></div><div class="row"><span>Preview rendering</span><strong class="ok">Operational</strong></div><div class="row"><span>Share links</span><strong class="ok">Operational</strong></div></section><article class="incident"><p class="time">August 3, 14:20 UTC · Resolved</p><h2>Delayed cover generation</h2><p>New works remained available, but Gallery cover images were delayed for 18 minutes. The queue recovered after a storage timeout was isolated.</p></article></main>
+</body>
+</html>

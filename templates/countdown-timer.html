@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Launch countdown timer</title>
+</head>
+<body>
+<style>*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#f6f7fb;color:#172033}button,a{font:inherit}.wrap{width:min(960px,calc(100% - 32px));margin:auto}</style><style>main{min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at top,#dbeafe,#f8fafc 55%)}.panel{text-align:center;max-width:620px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0}.cell{background:#fff;border:1px solid #dbe2ef;border-radius:14px;padding:18px 10px}.cell strong{display:block;font-size:36px;font-variant-numeric:tabular-nums}.cell span{font-size:12px;color:#64748b;text-transform:uppercase}@media(max-width:520px){.grid{grid-template-columns:repeat(2,1fr)}}</style><main><section class="panel"><h1>Public v2.0 ships in</h1><div class="grid"><div class="cell"><strong id="d">00</strong><span>Days</span></div><div class="cell"><strong id="h">00</strong><span>Hours</span></div><div class="cell"><strong id="m">00</strong><span>Minutes</span></div><div class="cell"><strong id="s">00</strong><span>Seconds</span></div></div><p style="color:#475569">Single-file countdown with zero external dependencies.</p></section></main><script>const target=Date.now()+14*864e5;function tick(){const diff=Math.max(0,target-Date.now());const d=Math.floor(diff/864e5),h=Math.floor(diff/36e5)%24,m=Math.floor(diff/6e4)%60,s=Math.floor(diff/1e3)%60;for(const[k,v]of[["d",d],["h",h],["m",m],["s",s]])document.getElementById(k).textContent=String(v).padStart(2,"0")}tick();setInterval(tick,1000)</script>
+</body>
+</html>

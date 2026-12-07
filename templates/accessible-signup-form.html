@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessible signup form</title>
+</head>
+<body>
+<style>*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#f6f7fb;color:#172033}button,a{font:inherit}.wrap{width:min(960px,calc(100% - 32px));margin:auto}</style><style>main{min-height:100vh;display:grid;place-items:center;padding:32px}.card{width:min(460px,100%);background:white;padding:32px;border-radius:18px;box-shadow:0 20px 60px #26304a18}.card h1{margin:0 0 8px}.card>p{color:#687086;line-height:1.6}label{display:block;font-weight:650;margin:20px 0 7px}input{width:100%;padding:13px;border:1px solid #cbd0dc;border-radius:9px;font:inherit}input:focus{outline:3px solid #8b82ff55;border-color:#6257d8}small{display:block;margin-top:6px;color:#687086}button{width:100%;border:0;border-radius:9px;padding:14px;background:#5546d7;color:white;font-weight:700;margin-top:24px}</style><main><form class="card"><h1>Create your workspace</h1><p>Use a real email so we can send account recovery instructions.</p><label for="name">Display name</label><input id="name" autocomplete="name" required><label for="email">Email address</label><input id="email" type="email" autocomplete="email" aria-describedby="email-help" required><small id="email-help">We never publish your email.</small><label for="password">Password</label><input id="password" type="password" autocomplete="new-password" minlength="12" required><button>Create account</button></form></main>
+</body>
+</html>
